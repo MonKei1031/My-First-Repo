@@ -1,0 +1,61 @@
+body{
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    border: none;
+    background-color: #f4f4f9;
+    
+}
+
+#box-inside-a-box{
+    background-color: #ffffff;
+    padding: 20px;
+    width: 300px;
+    
+}
+
+h1, a, input{
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid rgb(180, 178, 178); 
+}
+
+h1, #add-task-button{
+    background-color: #0078d4;
+    color: white;
+}
+
+#add-task-box{
+    display: flex;
+    flex-direction: row;
+    
+    gap: 0;
+    border: 1px solid rgb(180, 178, 178); 
+    border-radius: 5px;
+}
+
+input{
+    border: none;
+    flex-grow: 1;
+    border-radius: 5px;
+}
+
+#tasks{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+
+}
+
+.incomplete{
+    background-color: #dbeef4;
+}
+
+.complete{
+    background-color: #a9d08e;
+    text-decoration: line-through;
+}
