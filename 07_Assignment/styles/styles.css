@@ -17,7 +17,7 @@ nav {
     text-align: center;
 }
 
-nav>ul>li>a:hover {
+nav >ul > li > a:hover {
     color: #f05d1f;
 }
 
@@ -26,7 +26,7 @@ li {
     display: inline-block;
 }
 
-ul>li>a {
+ul > li > a {
     color: white;
 }
 
@@ -37,20 +37,29 @@ ul>li>a {
     margin: 0 auto;
 }
 
-#about-me > h2{
+#about-me > h2 {
     font-size: 50px;
 }
 
-#about-me > img{
-    width: 500px;
+#about-me > img {
+    width: 200px;
 }
 
-#about-me > h3{
+#about-me > h3 {
     font-size: 40px;
 }
 
-#about-me > p{
+#about-me > p {
     font-size: 20px;
+}
+
+#projects > h2 {
+  text-align: center;
+}
+
+#projects table {
+  width: 80%;
+  margin: 0 auto;
 }
 
 td, p, label {
@@ -63,14 +72,14 @@ table, th, td {
 }
 
 
-li>a {
+li > a {
     text-decoration: none;
     color: #9ed2ee;
     font-size: 18px;
     margin: 0 10px;
 }
 
-#comments>label {
+#comments > label {
     color: #9ed2ee;
 }
 
@@ -87,22 +96,17 @@ li>a {
     background-color: #111827;
 }
 
-.forms {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-bottom: 20px;
-
-}
-
 .section-container {
     padding: 10px;
     max-width: 30%;
 }
 
-#email-form>input {
+#email-form > input,
+#email-form > label {
     width: 250px;
     height: 20px;
+    display: block;
+    margin-bottom: 20px;
 }
 
 #radio {
@@ -117,9 +121,8 @@ li>a {
     row-gap: 10px;
 }
 
-#radio-form>input {
+#radio-form > input {
     margin: 0;
-
 }
 
 #checkboxes {
@@ -130,7 +133,7 @@ li>a {
     row-gap: 10px;
 }
 
-#comments>textarea {
+#comments > textarea {
     width: 400px;
     height: 150px;
     max-width: 100%;

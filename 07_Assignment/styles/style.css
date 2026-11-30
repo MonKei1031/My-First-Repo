@@ -37,27 +37,32 @@ ul>li>a {
     margin: 0 auto;
 }
 
-#about-me > h2{
+#about-me>h2 {
     font-size: 50px;
 }
 
-#about-me > img{
-    width: 500px;
+#about-me>img {
+    width: 100px;
+    height: auto;
 }
 
-#about-me > h3{
+#about-me>h3 {
     font-size: 40px;
 }
 
-#about-me > p{
+#about-me>p {
     font-size: 20px;
 }
 
-td, p, label {
+td,
+p,
+label {
     color: #f05d1f;
 }
 
-table, th, td {
+table,
+th,
+td {
     border: 1px solid #9ed2ee;
     padding: 10px;
 }
@@ -160,4 +165,3 @@ footer {
     padding: 10px;
     margin: 0 auto;
 }
-

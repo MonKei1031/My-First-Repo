@@ -1,0 +1,3 @@
+I just imagined imaginary boxes as a set of large boxes that can be divided into smaller boxes that can be grouped by how similar their content are. For example, the common practice is that you put the nav bars on top so automatically I see them as one group.
+
+This way made it easier to understand and group the website. I also basically just grouped everything that are under a header text which made it really easy to group.
