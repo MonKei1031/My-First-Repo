@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    align-items: center;
+    background-color: #212529;
+    color : white;
+}
+
+p{
+    color: #a6abad;
+}
+
+header{
+    background-color: #6f2cf5;
+    display: flex;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    margin: 5px 0 5px 10px;
+    align-items: center;
+    margin-right: 200px;
+}
+
+header > nav> img{
+    height: 40px;
+}
+
+
+header > nav> ul > li{
+    display: inline;
+    text-decoration: none;
+}
+
+header > nav> ul > li >a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 12px;
+}
+
+input{
+    background-color: #6227d9;
+    border: 1px solid #cec1e7;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+#searchbar::placeholder {
+    color: #cec1e7;
+    font-size: 12px;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+    width: 600px;
+    margin-inline: auto;
+    padding-bottom: 40px;
+}
+
+#introduction > img{
+    height: 100px;
+    padding: 20px;
+}
+
+#introduction > h1{
+    font-size: 40px;
+    padding: 10px;
+    text-align: center;
+}
+
+#introduction > p{
+    font-size: 16px;
+    padding: 10px;
+    text-align: center;
+}
+
+#docs{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 20px 0;
+}
+
+#docs > a, p{
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#docs > p{
+    font-size: 12px;
+    padding: 10px 40px 10px 10px;
+    text-align: center;
+    color: #a6abad;
+    background-color: #303337;
+    border: 1px solid #575658;
+}
+
+#docs > a{
+    font-size: 12px;
+    color: white;
+    background-color: #6f2cf5;
+    padding: 10px 20px 10px 20px;
+    border: 1px solid #6f2cf5;
+}
+
+
+#download{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0px 0 20px 0;
+    color: #aeb2b6;
+    font-size: 11px;
+}
+
+#download > a{
+    color: #606264;
+}
+
+#bottom{
+    margin-top: 20px;
+}
+
+#bottom > img{
+    height: 70px;
+    padding: 10px;
+}
+
+#bottom > p{
+    margin: 10px 0 10px 0;
+}
+
+#bottom > a{
+    color: #6ea8fe;
+    margin-bottom: 20px;
+}
+

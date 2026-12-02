@@ -6,17 +6,15 @@ body{
     text-align: center;
     border: none;
     background-color: #f4f4f9;
-    
 }
 
 #box-inside-a-box{
     background-color: #ffffff;
     padding: 20px;
     width: 300px;
-    
 }
 
-h1, a, input{
+h1, li, input, button{
     border-radius: 10px;
     padding: 10px;
     border: 1px solid rgb(180, 178, 178); 
@@ -27,7 +25,7 @@ h1, #add-task-button{
     color: white;
 }
 
-#add-task-box{
+#add-task-box > form{
     display: flex;
     flex-direction: row;
     gap: 0;
@@ -35,7 +33,7 @@ h1, #add-task-button{
     border-radius: 5px;
 }
 
-input{
+input, button{
     border: none;
     flex-grow: 1;
     border-radius: 5px;
@@ -46,7 +44,7 @@ input{
     padding: 5px;
 }
 
-#tasks-list > ul > li> a{
+#tasks-list > ul > li{
     display: flex;
     flex-direction: row;
     margin-bottom: 10px;
@@ -54,7 +52,7 @@ input{
     font-size: 12px;
 }
 
-.incomplete{
+li{
     background-color: #dbeef4;
 }
 
