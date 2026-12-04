@@ -24,7 +24,7 @@ header img{
     height: 30px;
 }
 
-.langsign{
+.header-top div{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -125,23 +125,19 @@ main > section{
 
 /* More Reasons to join */
 
-.reasons{
+.reasons-section{
     margin: 40px 60px auto 60px;
     padding: 20px;
 }
 
-.more-reasons{
+.reasons-section section{
     display: flex;
     justify-content: space-between;
     gap: 12px;
     margin-top: 20px;
 }
 
-.more-reasons *{
-   background: none;
-}
-
-.more-reasons > div{
+.reasons-section section > div{
     display: flex;
     flex-direction: column;
     width: 25%;
@@ -150,7 +146,7 @@ main > section{
     background: linear-gradient(to bottom right, #191f41, #200d16);
 }
 
-.more-reasons > div >p{
+.reasons-section section> div >p{
     margin-top: 20px;
 }
 
@@ -198,22 +194,22 @@ main > section{
 
 /* before footer */
 
-.befooter{
+.before-footer-links{
     text-align: center;
     width: 35%;
     margin-inline: auto;
 }
 
-.befooter > p{
+.before-footer-links > p{
     font-size: 14px;
     padding: 7px;
 }
 
-.befooter input{
+.before-footer-links input{
     width: 75%;
 }
 
-.befooter  button{
+.before-footer-links button{
     max-width: 25%;
 }
 
@@ -238,16 +234,17 @@ footer *{
     padding: 5px;
 }
 
-.footerlang{
+.footer-language{
     margin-top: 50px;
     padding-bottom: 50px;
 }
 
-.footerlang p{
+.footer-language p{
     font-size: 12px;
+    margin-top: 20px;
 }
 
-.language-select-footer{
+.footer-langauge select{
     margin-bottom: 30px;
     font-weight: bold;
 }
