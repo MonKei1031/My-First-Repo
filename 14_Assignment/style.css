@@ -1,0 +1,259 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(85, 85, 85);
+    
+}
+
+input, div{
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button{
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 20px;
+}
+
+/* Headshot ang ulo */
+header{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid gray;
+    border-radius: 0;
+    padding: 10px 100px 10px 55px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+header a, ul{
+    padding: 5px;
+}
+
+
+header img{
+    height: 35px;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    padding: 5px 20px;
+}
+
+header a{
+    text-decoration: none;
+    font-size: 20px;
+}
+
+header input{
+    width: 995px;
+    padding: 10px 30px;
+    font-size: 20px;
+}
+
+header button{
+    background-color: white;
+    border: 1px solid #1b75d0;
+    color: blue;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.signup-btn{
+    background-color: #1b75d0;
+    border: 1px solid white;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+}
+
+
+/* Navi */
+.side-nav{
+    position: fixed;
+    margin: 20px auto auto 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.side-nav img{
+    width: auto;
+}
+
+.side-nav ul li{
+    list-style: none;
+    padding: 5px;
+}
+
+.side-nav li a{
+    text-decoration: none;
+    font-size: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    padding: 5px;
+}
+
+main{
+    margin: 0px 100px 200px 275px;
+}
+
+
+/* HERO HEROOO */
+.hero-section{
+    background-color: #f9fafa;
+    display: flex;
+    
+}
+
+.hero-section div{
+    border: none;
+    margin: 80px 0px 0px 50px;
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.highlighted-text{
+    background-image: url("/images/background-image.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    color: white;
+    padding: 3px 15px;
+}
+
+.hero-section img{
+    height: 300px;
+    margin-right: 50px;
+    margin: 100px 50px 0px auto;
+}
+
+.new-line{
+    display: block;
+}
+
+.hero-section p{
+    font-size: 18px;
+}
+
+.hero-section form{
+    margin-top: 30px;
+}
+
+.hero-section form a{
+    color: #1b75d0;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+
+/* content buddyyy */
+.content-body{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.content-body > p{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.main-containers{
+    display: flex;
+    align-items: center;
+}
+
+.main-containers > img{
+    height: 250px;
+    margin: 40px 0px 0px auto;
+}
+
+.main-containers > div{
+    margin: 30px auto 20px 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border: none;
+}
+
+.main-containers > div > img, 
+.advertising-api-container img{
+    height: 50px;
+    width: auto;
+    align-self: flex-start;
+}
+
+
+.main-containers p{
+    font-size: 20px;
+}
+
+.main-containers form a,
+.advertising-api-container a{
+    color: #1b75d0;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+.only-gray-container{
+    background-color: #3b4045;
+
+}
+
+.only-gray-container p,
+.only-gray-container span{
+    color: white;
+}
+
+.only-gray-container span{
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.different-button{
+    font-size: 24px;
+    border: none;
+    background-color: #e7700d;
+}
+
+.advertising-api-container{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.advertising-api-container div{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    
+}
+
+.advertising-api-container div img{
+    padding: 20px 0px 5px 40px;
+}
+
+.advertising-api-container div p{
+    padding: 20px 40px 0px 40px;
+    font-size: 20px;
+}
+
+.advertising-api-container div form{
+    padding: 50px 0px 30px 40px;
+    margin-top: auto;
+}
+
+
+
