@@ -106,7 +106,7 @@ main > section{
     margin-bottom: 10px;
 }
 
-.trnd-drp {
+.trend-drop{
     display: flex;
     gap: 20px;
     align-items: center;
@@ -170,25 +170,26 @@ main > section{
     flex-direction: column;
 }
 
-.FAQ > h3 {
+.FAQ > h3{
     margin-bottom: 40px;
 }
 
-.FAQ > div{
-     display: flex;
+.FAQ > ul{
+    display: flex;
     justify-content: space-between;
     background-color: #2d2d2d;
     align-items: center;
     padding: 15px;
     margin-bottom: 7px;
+    list-style: none;
 }
 
-.FAQ div  h4, p{
+.FAQ ul  h4, p{
     margin: 0px;
     padding: 0px;
 }
 
-.faq > p{
+.FAQ  p{
     font-size: 30px;
 }
 
