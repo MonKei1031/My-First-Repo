@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #0d1117;
+}
+
+header {
+    background-color: #25292e;
+    color: white;
+}
+
+header section {
+    display: flex;
+    justify-content: space-between;
+}
+
+header div,
+header form {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+
+header ul {
+    display: flex;
+    flex-direction: row;
+    margin-left: 20px;
+    gap: 30px;
+    list-style: none;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+header form {
+    margin: auto 10px;
+}
+
+header form div {
+    border: 1px solid gray;
+    padding: 10px 12px;
+
+}
+
+header form div input {
+    background: none;
+    border: none;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+header form div input::placeholder {
+    color: white;
+
+}
+
+header form div,
+input {
+    border-radius: 5px;
+}
+
+header form>input {
+    background: none;
+    color: white;
+    padding: 7px;
+    margin-left: 20px;
+    border: 1px solid white;
+}
+
+.sign-in-button {
+    border: none;
+}
+
+.second-nav {
+    align-self: center;
+    padding: 20px;
+
+}
+
+.second-nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 30px;
+}
+
+.second-nav a {
+    text-decoration: none;
+    color: #9198a1;
+}
+
+.second-nav a:hover{
+    color: white;
+}
+
+.second-nav span {
+    color: white;
+    border-bottom-color: #4493f8;
+    border-bottom: 2px solid #4493f8;
+    padding-bottom: 30px;
+}
+
+.side-profiles {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 30px;
+    top: 150px;
+    border: 1px solid #353c44;
+    margin-right: 80px;
+    border-radius: 5px;
+
+
+}
+
+.side-profiles>div,
+.side-profiles>a {
+    display: flex;
+    gap: 10px;
+    color: white;
+    padding: 20px;
+}
+
+
+.side-profile-bottom img {
+    height: 12px;
+}
+
+
+
+.side-profiles>div a {
+    font-size: 12px;
+}
+
+.side-profile-title {
+    background-color: #25292e;
+    border-bottom: #353c44 1px solid;
+}
+
+.side-profiles li,
+.side-profiles>div {
+    display: flex;
+    align-items: center;
+    border-bottom: #353c44 2px solid;
+}
+
+.side-profiles li>img {
+    height: 50px;
+    border-radius: 100px;
+    padding: 15px;
+}
+
+.side-profiles ul p {
+    color: gray;
+}
+
+.side-profiles li>div {
+    padding: 10px 40px 10px 5px;
+    gap: 20px;
+}
+
+.side-profiles li>div div {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.side-profiles li>div div img {
+    align-self: center;
+}
+
+.side-profiles a {
+    text-decoration: none;
+    color: #4493f8;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin: 60px 550px;
+    gap: 40px;
+}
+
+main p {
+    color: #9198a1;
+}
+
+main > p{
+    font-size: 28px;
+} 
+
+main section {
+    border: 2px solid #353c44;
+}
+
+main section div img{
+    width: 24px;
+}
+
+.game-off-section {
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+    border:#353c44 1px solid;
+}
+
+.game-off-section>img {
+    height: 400px;
+    align-self: center;
+    border-radius: 5px 5px 0 0;
+    border:#353c44 1px solid;
+}
+
+
+.game-off-section > div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.game-off-section > div div{
+    display: flex;
+    gap: 10px;
+}
+
+.game-engine-section{
+    display: flex;
+    flex-direction: column;
+    border-radius: 5px;
+}
+
+.game-engine-section > div{
+    display: flex;
+    padding: 15px;
+    gap: 10px;
+}
+
+.game-engine-section > div div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+.game-engine-section > div div h1,
+.game-off-section > div h1{
+    font-size: 30px;
+}
+
+.game-engine-section > div div h1,
+.game-engine-section > div div a,
+.game-off-section > div a{
+    text-decoration: none;
+    color: #4493f8;
+}
+
+.game-engine-section-info img{
+    width: 150px;
+}
+
+footer{
+    padding: 200px 200px 40px 200px;
+    display: flex;
+    gap: 20px;
+    align-self: center;
+}
+
+footer *{
+    color: #72767a;
+    text-decoration: none;
+    list-style: none;
+}
+
+footer li{
+    display: flex;
+    gap: 20px;
+}
